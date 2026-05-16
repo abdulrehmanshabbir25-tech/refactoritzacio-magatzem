@@ -3,6 +3,8 @@ import org.junit.jupiter.api.Test;
 
 class MagatzemTest {
 
+	
+	//codigo nuevo
     @Test
     void testDegradacioNormal() {
         Article[] art = { new Article("Poma", 10, 20) };
