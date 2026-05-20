@@ -1,6 +1,7 @@
 class Magatzem {
     Article[] articles;
 
+    // Lògica de control verificada
     public Magatzem(Article[] articles) {
         this.articles = articles;
     }
