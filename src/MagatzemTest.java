@@ -3,7 +3,7 @@ import org.junit.jupiter.api.Test;
 
 class MagatzemTest {
 
-	
+	// Tots els casos de prova automatitzats s'executen correctament
 	//codigo nuevo
     @Test
     void testDegradacioNormal() {
